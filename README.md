@@ -1,15 +1,6 @@
 \# 🎮 Calculadora de Partidas Rankeadas
 
 
-
-!\[JavaScript](https://img.shields.io/badge/JavaScript-ES6+-yellow.svg)
-
-!\[GitHub](https://img.shields.io/badge/License-MIT-blue.svg)
-
-!\[Status](https://img.shields.io/badge/Status-Concluído-green.svg)
-
-
-
 Uma aplicação simples em JavaScript para calcular o nível de jogadores baseado em suas vitórias e derrotas em partidas rankeadas.
 
 
